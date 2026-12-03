@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# PyCharm
+.idea/
+
+# Test reports
+allure-results/
+allure-report/
+reports/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
